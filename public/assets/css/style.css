@@ -1,0 +1,37 @@
+#csec-calculator-wrapper {
+    --primary-color: var(--e-global-color-primary, #6a1b9a);
+    --secondary-color: var(--e-global-color-secondary, #f9a825);
+    --text-color: var(--e-global-color-text, #333333);
+    --accent-color: #D4AF37;
+    --background-light: #f9f9f9;
+    --border-color: #ddd;
+    font-family: inherit;
+    color: var(--text-color);
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.csec-form-container { display: flex; flex-wrap: wrap; gap: 30px; }
+.csec-input-column, .csec-results-column { flex: 1; min-width: 300px; }
+.csec-form-group { margin-bottom: 20px; }
+.csec-form-group label { display: block; font-weight: bold; margin-bottom: 8px; font-size: 16px; }
+.csec-form-group input[type="text"], .csec-form-group select { width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 4px; font-size: 16px; box-sizing: border-box; }
+.csec-checkbox-group label { display: flex; align-items: center; font-weight: normal; margin-bottom: 10px; }
+.csec-checkbox-group input[type="checkbox"] { margin-right: 10px; width: 18px; height: 18px; }
+#csec-calculate-btn { background-color: var(--primary-color); color: #fff; border: none; padding: 15px 25px; border-radius: 5px; cursor: pointer; font-size: 18px; font-weight: bold; width: 100%; transition: background-color 0.3s; }
+#csec-calculate-btn:hover { background-color: var(--secondary-color); }
+.csec-results-column { background-color: var(--background-light); padding: 25px; border-radius: 8px; border: 1px solid #e5e5e5; }
+.csec-results-column h3 { margin-top: 0; border-bottom: 2px solid var(--accent-color); padding-bottom: 10px; }
+#csec-results-content .csec-placeholder { color: #888; font-style: italic; }
+.csec-result-item { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #eee; }
+.csec-result-item span:last-child { font-weight: bold; }
+#csec-total { margin-top: 20px; padding-top: 15px; border-top: 2px solid var(--accent-color); display: flex; justify-content: space-between; font-size: 20px; font-weight: bold; }
+.csec-disclaimer { margin-top: 20px; font-size: 13px; color: #777; background-color: #fff; border-left: 3px solid var(--accent-color); padding: 10px; border-radius: 4px; }
+.csec-faq-section { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border-color); }
+.csec-faq-item { margin-bottom: 15px; }
+.csec-faq-item h4 { margin-bottom: 5px; color: var(--primary-color); }
+.csec-faq-item p { margin-top: 0; font-size: 14px; line-height: 1.6; }
